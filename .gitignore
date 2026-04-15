@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+dist/
+out/
+
+# Build artifacts
+*.vsix
+package-lock.json (Recommended to keep if you want consistent builds, but some prefer to ignore)
+*.tsbuildinfo
+
+# VS Code specific
+.vscode-test/
+.vscode/
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/tasks.json
+
+# Webview Build
+agent-visualizer/dist/
+agent-visualizer/build/
+agent-visualizer/node_modules/
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Misc
+.env
+*.log

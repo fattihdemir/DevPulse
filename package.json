@@ -1,0 +1,86 @@
+{
+  "name": "devpulse-companion",
+  "displayName": "DevPulse Companion",
+  "description": "Minimalist companion strip for agent pipelines",
+  "version": "1.0.0",
+  "publisher": "devfatih",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/devfatih/devpulse-companion"
+  },
+  "icon": "media/icon.png",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "AI",
+    "Visualization",
+    "Other"
+  ],
+  "keywords": [
+    "agent",
+    "ai",
+    "llm",
+    "crewai",
+    "react-flow",
+    "antigravity"
+  ],
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "viewsContainers": {
+      "panel": [
+        {
+          "id": "companions-panel",
+          "title": "Companions 🤖",
+          "icon": "media/icon.png"
+        }
+      ]
+    },
+    "views": {
+      "companions-panel": [
+        {
+          "type": "webview",
+          "id": "devpulseCompanion.view",
+          "name": "Companion Strip"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "devpulse-companion.focus",
+        "title": "Focus DevPulse Companion"
+      },
+      {
+        "command": "devpulse-companion.startAITask",
+        "title": "Start AI Task"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "devpulse-companion.focus",
+        "key": "ctrl+alt+a",
+        "mac": "cmd+alt+a"
+      }
+    ],
+    "chatParticipants": [
+      {
+        "id": "devpulse-companion.agent",
+        "name": "agent",
+        "description": "Visualizes your AI Agent executions on the dashboard.",
+        "isDefault": false
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "cd agent-visualizer && npm run build && cd .. && npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/mocha": "^10.0.10",
+    "@types/node": "16.x",
+    "@types/vscode": "^1.90.0",
+    "typescript": "^5.1.3"
+  }
+}
