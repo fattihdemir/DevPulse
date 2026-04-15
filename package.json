@@ -6,7 +6,7 @@
   "publisher": "devfatih",
   "repository": {
     "type": "git",
-    "url": "https://github.com/devfatih/devpulse-companion"
+    "url": "https://github.com/devfatih/DevPulse"
   },
   "icon": "media/icon.png",
   "engines": {
