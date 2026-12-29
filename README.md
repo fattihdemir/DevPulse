@@ -1,14 +1,18 @@
 <div align="center">
   <img src="./media/icon.png" alt="DevPulse Companion Logo" width="128"/>
   <h1>DevPulse Companion V1.0</h1>
-  <p><strong>The ultimate Studio & Autopilot orchestrator for Antigravity & local LLM Multi-Agent programming.</strong></p>
+  <p><strong>The ultimate Studio &amp; Autopilot orchestrator for Antigravity &amp; local LLM Multi-Agent programming.</strong></p>
+</div>
+
+<div align="center">
+  <img src="./media/screenshot.jpg" alt="DevPulse Companion Screenshot" width="90%"/>
 </div>
 
 ---
 
 ## 🚀 Overview
 
-**DevPulse Companion** is a revolutionary Visual Studio Code extension that bridges the gap between raw LLM text generation and physical, autonomous multi-agent software development. Optimized for **Antigravity**, this tool doesn't just chat with you—it physically architects, delegates, and writes code files directly to your workspace using an interactive React Flow node graph.
+**DevPulse Companion** is a Visual Studio Code extension that bridges the gap between raw LLM text generation and physical, autonomous multi-agent software development. Optimized for **Antigravity**, this tool doesn't just chat with you—it physically architects, delegates, and writes code files directly to your workspace using an interactive React Flow node graph.
 
 ---
 
@@ -41,7 +45,7 @@ Every bit of code generated flows through an automatic Cross-Team Review checkpo
 ## 💻 Usage Instructions
 
 1. **Activate the Panel:** Open the bottom panel and switch to the `Companions 🤖` tab.
-2. **Choose Your Architecture:** 
+2. **Choose Your Architecture:**
    - Toggle **Autopilot** `ON` for fully autonomous graph generation.
    - Toggle **Autopilot** `OFF` to manually spawn and drag agents using `+ Add Agent`. Rename them via the right sidebar to set their personas.
 3. **Trigger the Orchestrator:** Press `Ctrl+Shift+P` and execute `Start AI Task` (or just type `@agent` in the core VS Code Chat).
@@ -61,7 +65,7 @@ We are constantly evolving! Here's what's on the horizon for DevPulse Companion:
 
 ## 🤝 Contributing
 
-Interested in building the future of AI Agent visualization? We'd love your help! 
+Interested in building the future of AI Agent visualization? We'd love your help!
 Check out our [Contributing Guide](./CONTRIBUTING.md) to get started with the codebase.
 
 ## 📜 License
@@ -73,4 +77,3 @@ This project is licensed under the [MIT License](./LICENSE).
 <div align="center">
   <p>Built with ❤️ by <b>devfatih</b> specifically for the <b>Antigravity</b> ecosystem.</p>
 </div>
-
